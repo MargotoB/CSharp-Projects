@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Downloads\\PS-Lab3-example3\\PS-Lab3-example3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A71E07A6-F620-46E1-8C30-D6AE9552136A}|MinimalMVVM\\MinimalMVVM.csproj|c:\\users\\admin\\downloads\\ps-lab3-example3\\ps-lab3-example3\\minimalmvvm\\view\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A71E07A6-F620-46E1-8C30-D6AE9552136A}|MinimalMVVM\\MinimalMVVM.csproj|solutionrelative:minimalmvvm\\view\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A71E07A6-F620-46E1-8C30-D6AE9552136A}|MinimalMVVM\\MinimalMVVM.csproj|c:\\users\\admin\\downloads\\ps-lab3-example3\\ps-lab3-example3\\minimalmvvm\\view\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A71E07A6-F620-46E1-8C30-D6AE9552136A}|MinimalMVVM\\MinimalMVVM.csproj|solutionrelative:minimalmvvm\\view\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A71E07A6-F620-46E1-8C30-D6AE9552136A}|MinimalMVVM\\MinimalMVVM.csproj|c:\\users\\admin\\downloads\\ps-lab3-example3\\ps-lab3-example3\\minimalmvvm\\viewmodel\\lowerpresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A71E07A6-F620-46E1-8C30-D6AE9552136A}|MinimalMVVM\\MinimalMVVM.csproj|solutionrelative:minimalmvvm\\viewmodel\\lowerpresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A71E07A6-F620-46E1-8C30-D6AE9552136A}|MinimalMVVM\\MinimalMVVM.csproj|c:\\users\\admin\\downloads\\ps-lab3-example3\\ps-lab3-example3\\minimalmvvm\\viewmodel\\presenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A71E07A6-F620-46E1-8C30-D6AE9552136A}|MinimalMVVM\\MinimalMVVM.csproj|solutionrelative:minimalmvvm\\viewmodel\\presenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A71E07A6-F620-46E1-8C30-D6AE9552136A}|MinimalMVVM\\MinimalMVVM.csproj|c:\\users\\admin\\downloads\\ps-lab3-example3\\ps-lab3-example3\\minimalmvvm\\viewmodel\\observableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A71E07A6-F620-46E1-8C30-D6AE9552136A}|MinimalMVVM\\MinimalMVVM.csproj|solutionrelative:minimalmvvm\\viewmodel\\observableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A71E07A6-F620-46E1-8C30-D6AE9552136A}|MinimalMVVM\\MinimalMVVM.csproj|c:\\users\\admin\\downloads\\ps-lab3-example3\\ps-lab3-example3\\minimalmvvm\\viewmodel\\delegatecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A71E07A6-F620-46E1-8C30-D6AE9552136A}|MinimalMVVM\\MinimalMVVM.csproj|solutionrelative:minimalmvvm\\viewmodel\\delegatecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\PS-Lab3-example3\\PS-Lab3-example3\\MinimalMVVM\\View\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MinimalMVVM\\View\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\PS-Lab3-example3\\PS-Lab3-example3\\MinimalMVVM\\View\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MinimalMVVM\\View\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T15:25:39.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LowerPresenter.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\PS-Lab3-example3\\PS-Lab3-example3\\MinimalMVVM\\ViewModel\\LowerPresenter.cs",
+              "RelativeDocumentMoniker": "MinimalMVVM\\ViewModel\\LowerPresenter.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\PS-Lab3-example3\\PS-Lab3-example3\\MinimalMVVM\\ViewModel\\LowerPresenter.cs",
+              "RelativeToolTip": "MinimalMVVM\\ViewModel\\LowerPresenter.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA5wCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T15:23:34.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\PS-Lab3-example3\\PS-Lab3-example3\\MinimalMVVM\\View\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MinimalMVVM\\View\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\PS-Lab3-example3\\PS-Lab3-example3\\MinimalMVVM\\View\\MainWindow.xaml",
+              "RelativeToolTip": "MinimalMVVM\\View\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-26T15:17:22.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Presenter.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\PS-Lab3-example3\\PS-Lab3-example3\\MinimalMVVM\\ViewModel\\Presenter.cs",
+              "RelativeDocumentMoniker": "MinimalMVVM\\ViewModel\\Presenter.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\PS-Lab3-example3\\PS-Lab3-example3\\MinimalMVVM\\ViewModel\\Presenter.cs",
+              "RelativeToolTip": "MinimalMVVM\\ViewModel\\Presenter.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAuwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T15:22:21.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DelegateCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\PS-Lab3-example3\\PS-Lab3-example3\\MinimalMVVM\\ViewModel\\DelegateCommand.cs",
+              "RelativeDocumentMoniker": "MinimalMVVM\\ViewModel\\DelegateCommand.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\PS-Lab3-example3\\PS-Lab3-example3\\MinimalMVVM\\ViewModel\\DelegateCommand.cs",
+              "RelativeToolTip": "MinimalMVVM\\ViewModel\\DelegateCommand.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T15:16:44.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ObservableObject.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\PS-Lab3-example3\\PS-Lab3-example3\\MinimalMVVM\\ViewModel\\ObservableObject.cs",
+              "RelativeDocumentMoniker": "MinimalMVVM\\ViewModel\\ObservableObject.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\PS-Lab3-example3\\PS-Lab3-example3\\MinimalMVVM\\ViewModel\\ObservableObject.cs",
+              "RelativeToolTip": "MinimalMVVM\\ViewModel\\ObservableObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T15:16:54.756Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

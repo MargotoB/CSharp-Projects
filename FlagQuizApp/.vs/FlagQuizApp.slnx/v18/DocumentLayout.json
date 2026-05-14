@@ -1,0 +1,168 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C#\\FlagQuizApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2F342CE-FCAA-9073-F40B-8044F40C6EAC}|FlagQuizApp\\FlagQuizApp.csproj|d:\\c#\\flagquizapp\\flagquizapp\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2F342CE-FCAA-9073-F40B-8044F40C6EAC}|FlagQuizApp\\FlagQuizApp.csproj|solutionrelative:flagquizapp\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2F342CE-FCAA-9073-F40B-8044F40C6EAC}|FlagQuizApp\\FlagQuizApp.csproj|d:\\c#\\flagquizapp\\flagquizapp\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A2F342CE-FCAA-9073-F40B-8044F40C6EAC}|FlagQuizApp\\FlagQuizApp.csproj|solutionrelative:flagquizapp\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2F342CE-FCAA-9073-F40B-8044F40C6EAC}|FlagQuizApp\\FlagQuizApp.csproj|d:\\c#\\flagquizapp\\flagquizapp\\country.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2F342CE-FCAA-9073-F40B-8044F40C6EAC}|FlagQuizApp\\FlagQuizApp.csproj|solutionrelative:flagquizapp\\country.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2F342CE-FCAA-9073-F40B-8044F40C6EAC}|FlagQuizApp\\FlagQuizApp.csproj|d:\\c#\\flagquizapp\\flagquizapp\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2F342CE-FCAA-9073-F40B-8044F40C6EAC}|FlagQuizApp\\FlagQuizApp.csproj|solutionrelative:flagquizapp\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\C#\\FlagQuizApp\\FlagQuizApp\\obj\\Debug\\net10.0-windows10.0.19041.0\\win-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FlagQuizApp\\obj\\Debug\\net10.0-windows10.0.19041.0\\win-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2F342CE-FCAA-9073-F40B-8044F40C6EAC}|FlagQuizApp\\FlagQuizApp.csproj|d:\\c#\\flagquizapp\\flagquizapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2F342CE-FCAA-9073-F40B-8044F40C6EAC}|FlagQuizApp\\FlagQuizApp.csproj|solutionrelative:flagquizapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2F342CE-FCAA-9073-F40B-8044F40C6EAC}|FlagQuizApp\\FlagQuizApp.csproj|d:\\c#\\flagquizapp\\flagquizapp\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2F342CE-FCAA-9073-F40B-8044F40C6EAC}|FlagQuizApp\\FlagQuizApp.csproj|solutionrelative:flagquizapp\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2F342CE-FCAA-9073-F40B-8044F40C6EAC}|FlagQuizApp\\FlagQuizApp.csproj|d:\\c#\\flagquizapp\\flagquizapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A2F342CE-FCAA-9073-F40B-8044F40C6EAC}|FlagQuizApp\\FlagQuizApp.csproj|solutionrelative:flagquizapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2F342CE-FCAA-9073-F40B-8044F40C6EAC}|FlagQuizApp\\FlagQuizApp.csproj|d:\\c#\\flagquizapp\\flagquizapp\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A2F342CE-FCAA-9073-F40B-8044F40C6EAC}|FlagQuizApp\\FlagQuizApp.csproj|solutionrelative:flagquizapp\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "D:\\C#\\FlagQuizApp\\FlagQuizApp\\MainPage.xaml",
+              "RelativeDocumentMoniker": "FlagQuizApp\\MainPage.xaml",
+              "ToolTip": "D:\\C#\\FlagQuizApp\\FlagQuizApp\\MainPage.xaml",
+              "RelativeToolTip": "FlagQuizApp\\MainPage.xaml",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAwwFkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-10T17:25:17.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "D:\\C#\\FlagQuizApp\\FlagQuizApp\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "FlagQuizApp\\MainPage.xaml.cs",
+              "ToolTip": "D:\\C#\\FlagQuizApp\\FlagQuizApp\\MainPage.xaml.cs",
+              "RelativeToolTip": "FlagQuizApp\\MainPage.xaml.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAcwL4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T16:37:26.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Country.cs",
+              "DocumentMoniker": "D:\\C#\\FlagQuizApp\\FlagQuizApp\\Country.cs",
+              "RelativeDocumentMoniker": "FlagQuizApp\\Country.cs",
+              "ToolTip": "D:\\C#\\FlagQuizApp\\FlagQuizApp\\Country.cs",
+              "RelativeToolTip": "FlagQuizApp\\Country.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T16:35:50.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "D:\\C#\\FlagQuizApp\\FlagQuizApp\\App.xaml.cs",
+              "RelativeDocumentMoniker": "FlagQuizApp\\App.xaml.cs",
+              "ToolTip": "D:\\C#\\FlagQuizApp\\FlagQuizApp\\App.xaml.cs",
+              "RelativeToolTip": "FlagQuizApp\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T17:56:44.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "D:\\C#\\FlagQuizApp\\FlagQuizApp\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "FlagQuizApp\\AppShell.xaml.cs",
+              "ToolTip": "D:\\C#\\FlagQuizApp\\FlagQuizApp\\AppShell.xaml.cs",
+              "RelativeToolTip": "FlagQuizApp\\AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T17:56:42.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\C#\\FlagQuizApp\\FlagQuizApp\\App.xaml",
+              "RelativeDocumentMoniker": "FlagQuizApp\\App.xaml",
+              "ToolTip": "D:\\C#\\FlagQuizApp\\FlagQuizApp\\App.xaml",
+              "RelativeToolTip": "FlagQuizApp\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-10T18:06:58.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.g.i.cs",
+              "DocumentMoniker": "D:\\C#\\FlagQuizApp\\FlagQuizApp\\obj\\Debug\\net10.0-windows10.0.19041.0\\win-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeDocumentMoniker": "FlagQuizApp\\obj\\Debug\\net10.0-windows10.0.19041.0\\win-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ToolTip": "D:\\C#\\FlagQuizApp\\FlagQuizApp\\obj\\Debug\\net10.0-windows10.0.19041.0\\win-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeToolTip": "FlagQuizApp\\obj\\Debug\\net10.0-windows10.0.19041.0\\win-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T18:03:56.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "D:\\C#\\FlagQuizApp\\FlagQuizApp\\AppShell.xaml",
+              "RelativeDocumentMoniker": "FlagQuizApp\\AppShell.xaml",
+              "ToolTip": "D:\\C#\\FlagQuizApp\\FlagQuizApp\\AppShell.xaml",
+              "RelativeToolTip": "FlagQuizApp\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-10T17:56:44.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "D:\\C#\\FlagQuizApp\\FlagQuizApp\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "FlagQuizApp\\MauiProgram.cs",
+              "ToolTip": "D:\\C#\\FlagQuizApp\\FlagQuizApp\\MauiProgram.cs",
+              "RelativeToolTip": "FlagQuizApp\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T17:56:40.537Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

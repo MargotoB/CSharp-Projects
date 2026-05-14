@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FlagQuizApp.MainPage"
+             BackgroundColor="#F0F4F8"
+             Shell.NavBarIsVisible="False">
+
+    <Grid VerticalOptions="Center" HorizontalOptions="Center">
+
+        <Border Padding="25" 
+                BackgroundColor="White"
+                StrokeThickness="0"
+                MaximumWidthRequest="450"
+                VerticalOptions="Center"
+                HorizontalOptions="Center">
+
+            <Border.StrokeShape>
+                <RoundRectangle CornerRadius="20" />
+            </Border.StrokeShape>
+
+            <Border.Shadow>
+                <Shadow Brush="Black" Offset="0,5" Radius="15" Opacity="0.1" />
+            </Border.Shadow>
+
+            <ScrollView>
+                <VerticalStackLayout Spacing="20">
+
+                    <Label Text="🌍 Flag Master" 
+                           FontSize="38" 
+                           FontAttributes="Bold" 
+                           HorizontalOptions="Center" 
+                           TextColor="#2C3E50"/>
+
+                    <Label x:Name="continentLabel"
+                           Text="Choose continent"
+                           FontSize="20"
+                           HorizontalOptions="Center"
+                           TextColor="#2C3E50"/>
+
+                    <FlexLayout x:Name="continentButtons" 
+                                Wrap="Wrap" 
+                                JustifyContent="Center" 
+                                AlignItems="Center">
+                        <Button Text="Asia" Clicked="Continent_Clicked" Margin="5" WidthRequest="110"/>
+                        <Button Text="Europe" Clicked="Continent_Clicked" Margin="5" WidthRequest="110"/>
+                        <Button Text="Africa" Clicked="Continent_Clicked" Margin="5" WidthRequest="110"/>
+                        <Button Text="North America" Clicked="Continent_Clicked" Margin="5" WidthRequest="140"/>
+                        <Button Text="South America" Clicked="Continent_Clicked" Margin="5" WidthRequest="140"/>
+                    </FlexLayout>
+
+                    <Label x:Name="questionLabel"
+                           Text="Which country's flag is this?"
+                           FontSize="20"
+                           HorizontalOptions="Center"
+                           IsVisible="False"
+                           TextColor="Black"/>
+
+                    <Border x:Name="flagBorder"
+                            Stroke="Black"
+                            StrokeThickness="1"
+                            HorizontalOptions="Center"
+                            IsVisible="False"
+                            Padding="0">
+                        <Border.StrokeShape>
+                            <Rectangle />
+                        </Border.StrokeShape>
+                        <Image x:Name="flagImage"
+                               HeightRequest="150"
+                               Aspect="AspectFit"/>
+                    </Border>
+
+                    <VerticalStackLayout x:Name="optionsContainer" Spacing="10" IsVisible="False">
+                        <Button x:Name="option1" Clicked="Answer_Clicked" BackgroundColor="#EDF2F7" TextColor="Black" HeightRequest="45"/>
+                        <Button x:Name="option2" Clicked="Answer_Clicked" BackgroundColor="#EDF2F7" TextColor="Black" HeightRequest="45"/>
+                        <Button x:Name="option3" Clicked="Answer_Clicked" BackgroundColor="#EDF2F7" TextColor="Black" HeightRequest="45"/>
+                        <Button x:Name="option4" Clicked="Answer_Clicked" BackgroundColor="#EDF2F7" TextColor="Black" HeightRequest="45"/>
+                    </VerticalStackLayout>
+
+                    <Label x:Name="scoreLabel"
+                           Text="Резултат: 0/0"
+                           HorizontalOptions="Center"
+                           FontSize="18"
+                           IsVisible="False"
+                           TextColor="Black"/>
+
+                </VerticalStackLayout>
+            </ScrollView>
+        </Border>
+    </Grid>
+</ContentPage>
